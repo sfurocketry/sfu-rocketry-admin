@@ -3,6 +3,16 @@
 // file in there with the same name (see README in that folder).
 export const projects = [
   {
+    slug: "cots-rocket",
+    status: "ongoing",
+    title: "COTS | Launch Canada",
+    categories: ["Mechanical","Avionics", "Propulsion"],
+    cardDescription: "",
+    summary: "",
+    image_caption: "",
+    image: `${import.meta.env.BASE_URL}images/projects/COTS_rocket.jpg`,
+  },
+  {
     slug: "lre-gen6",
     status: "ongoing",
     title: "LRE GEN6 | Experimental Cooling",
@@ -110,7 +120,7 @@ export const projects = [
   },
   {
     slug: "power-systems",
-    status: "ongoing",
+    status: "completed",
     title: "Power, Battery, and BMS Systems",
     categories: ["Hardware"],
     cardDescription: "",

@@ -191,7 +191,6 @@ export default function Events() {
       <section className="events-hero page-hero">
         <div className="events-hero-image" aria-hidden="true" />
         <div className="events-hero-content page-hero-content">
-          <p className="eyebrow">SFU Rocketry Calendar</p>
           <h1>Upcoming Events</h1>
           <p>Follow the test campaigns, milestones, and moments that bring our work to life.</p>
         </div>
@@ -199,7 +198,6 @@ export default function Events() {
 
       <section className="events-upcoming" aria-labelledby="upcoming-heading">
         <div className="events-list-heading">
-          <p className="eyebrow">Coming Up</p>
           <h2 id="upcoming-heading">Next 30 days</h2>
         </div>
         {loadState === "ready" && eventsWithin30Days.length > 0 && (

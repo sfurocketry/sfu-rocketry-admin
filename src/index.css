@@ -292,7 +292,10 @@ section.page { padding-top: 9rem; }
 }
 .projects-hero-content { padding: 9rem 2rem 6rem; }
 .projects-hero h1 { font-size: clamp(4rem, 9vw, 8rem); line-height: 0.9; font-weight: 400; margin: 0; }
-.projects-content { max-width: 1440px; padding-top: 3rem !important; }
+.projects-page section.projects-content {
+  max-width: 1400px;
+  padding: 3rem 1rem !important;
+}
 .projects-filter-label {
   margin: 1rem 0 0;
   font-size: clamp(1rem, 2vw, 1.25rem);
@@ -312,7 +315,10 @@ section.page { padding-top: 9rem; }
 .project-card-group {
   position: relative;
   isolation: isolate;
-  padding: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1rem, 2vw, 2rem);
+  color: var(--text);
+}
+.completed-project-group {
   color: #ffffff;
 }
 .completed-project-group::before {
