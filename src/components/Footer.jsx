@@ -6,7 +6,7 @@ const links = [
   { to: "/projects", label: "Projects" },
   { to: "/join", label: "Get Involved" },
   { to: "/events", label: "Events" },
-  { to: "https://www.sfurocketry.com/rocket-science", label: "Rocket Science", external: true },
+  //{ to: "/rocket-science", label: "Rocket Science"},
   { to: "/contact", label: "Contact" },
 ];
 
@@ -39,8 +39,11 @@ export default function Footer() {
           <a href="https://www.facebook.com/SFURocketry/" target="_blank" rel="noreferrer" aria-label="Facebook">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8h3.4Z" /></svg>
           </a>
+          <a href="https://www.youtube.com/@SFURocketry" target="_blank" rel="noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>
+          </a>
         </div>
-        <p>©2025 by SFU Rocketry</p>
+        <p>©2027 by SFU Rocketry</p>
       </div>
     </footer>
   );
